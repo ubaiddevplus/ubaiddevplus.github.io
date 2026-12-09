@@ -15,11 +15,18 @@
   try {
     saved = localStorage.getItem(KEY);
   } catch (e) {}
-  var lang =
-    saved ||
-    ((navigator.language || "en").toLowerCase().indexOf("ar") === 0
+
+  // ?lang=ar or ?lang=en (the app's links use it) wins over everything.
+  var q = null;
+  try {
+    q = new URLSearchParams(location.search).get("lang");
+  } catch (e) {}
+
+  var browser =
+    (navigator.language || "en").toLowerCase().indexOf("ar") === 0
       ? "ar"
-      : "en");
+      : "en";
+  var lang = q === "ar" || q === "en" ? q : saved || browser;
   root.setAttribute("data-lang", lang);
 
   document.addEventListener("DOMContentLoaded", function () {
