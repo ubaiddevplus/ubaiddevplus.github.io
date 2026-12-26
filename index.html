@@ -4,6 +4,25 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>UbaidDevPlus</title>
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="UbaidDevPlus" />
+    <meta
+      property="og:description"
+      content="I build apps that solve real problems"
+    />
+    <meta property="og:url" content="https://ubaiddevplus.github.io/" />
+    <meta
+      property="og:image"
+      content="https://ubaiddevplus.github.io/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap"
@@ -15,7 +34,10 @@
   </head>
   <body>
     <header>
-      <strong dir="ltr">UbaidDevPlus</strong>
+      <strong class="brand" dir="ltr">
+        <img src="/assets/apple-touch-icon.png" alt="" width="40" height="40" />
+        UbaidDevPlus
+      </strong>
       <button id="lang-toggle" type="button">العربية</button>
     </header>
     <main>
@@ -56,4 +78,53 @@
       >
     </footer>
   </body>
+  <div class="lines" aria-hidden="true" dir="ltr">
+    <span
+      style="
+        --a: 29deg;
+        --from: -220px, 5vh;
+        --to: calc(100vw + 40px), calc(5vh + 55vw + 144px);
+      "
+    ></span>
+    <span
+      style="
+        --a: -29deg;
+        --from: -220px, 95vh;
+        --to: calc(100vw + 40px), calc(95vh - 55vw - 144px);
+        --d: -0.7s;
+      "
+    ></span>
+    <span
+      style="
+        --a: 209deg;
+        --from: calc(100vw + 40px), 90vh;
+        --to: -220px, calc(90vh - 55vw - 144px);
+        --d: -1.4s;
+      "
+    ></span>
+    <span
+      style="
+        --a: 151deg;
+        --from: calc(100vw + 40px), 15vh;
+        --to: -220px, calc(15vh + 55vw + 144px);
+        --d: -2.1s;
+      "
+    ></span>
+    <span
+      style="
+        --a: 90deg;
+        --from: calc(8vw - 90px), -120px;
+        --to: calc(8vw - 90px), calc(100vh + 120px);
+        --d: -2.8s;
+      "
+    ></span>
+    <span
+      style="
+        --a: -90deg;
+        --from: calc(92vw - 90px), calc(100vh + 120px);
+        --to: calc(92vw - 90px), -120px;
+        --d: -3.5s;
+      "
+    ></span>
+  </div>
 </html>
