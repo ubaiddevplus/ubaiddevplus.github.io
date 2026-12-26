@@ -1,0 +1,42 @@
+{
+  "apps": [
+    {
+      "id": "sellfully",
+      "name": "Sellfully",
+      "status": { "en": "Coming soon", "ar": "قريباً" },
+      "tagline": {
+        "en": "Point of sale and shop management for Android.",
+        "ar": "نقطة بيع وإدارة محل لأندرويد."
+      },
+      "icon": "/assets/apps/sellfully/icon.jpg",
+      "banner": "/assets/apps/sellfully/banner.jpg",
+      "shots": [
+        "/assets/apps/sellfully/1.jpg",
+        "/assets/apps/sellfully/2.jpg",
+        "/assets/apps/sellfully/3.jpg",
+        "/assets/apps/sellfully/4.jpg",
+        "/assets/apps/sellfully/5.jpg"
+      ],
+      "features": [
+        { "en": "Works offline", "ar": "يعمل بدون إنترنت" },
+        { "en": "Barcode scanning", "ar": "مسح الباركود" },
+        { "en": "Debt tracking", "ar": "متابعة الديون" },
+        { "en": "Online store", "ar": "متجر إلكتروني" }
+      ],
+      "links": [
+        {
+          "label": { "en": "Privacy Policy", "ar": "سياسة الخصوصية" },
+          "url": "/apps/sellfully/privacy.html"
+        },
+        {
+          "label": { "en": "Terms of Use", "ar": "شروط الاستخدام" },
+          "url": "/apps/sellfully/terms.html"
+        },
+        {
+          "label": { "en": "Delete account", "ar": "حذف الحساب" },
+          "url": "/apps/sellfully/delete-account.html"
+        }
+      ]
+    }
+  ]
+}
