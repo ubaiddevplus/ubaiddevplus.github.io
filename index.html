@@ -82,6 +82,19 @@
         >ubaiddevplus.support@gmail.com</a
       >
     </footer>
+
+    <dialog id="viewer" style="padding: 0; border: 0; background: none">
+      <img alt="" style="display: block; max-width: 92vw; max-height: 90vh" />
+    </dialog>
+    <script>
+      const viewer = document.getElementById("viewer");
+      document.getElementById("apps").addEventListener("click", (e) => {
+        if (!e.target.matches(".shots img, .banner")) return;
+        viewer.querySelector("img").src = e.target.src;
+        viewer.showModal();
+      });
+      viewer.addEventListener("click", () => viewer.close());
+    </script>
   </body>
   <div class="lines" aria-hidden="true" dir="ltr">
     <span

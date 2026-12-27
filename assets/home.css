@@ -235,3 +235,11 @@ h2 {
 .brand img {
   border-radius: 50%;
 }
+
+.shots img,
+.banner {
+  cursor: zoom-in;
+}
+#viewer::backdrop {
+  background: #000d;
+}
