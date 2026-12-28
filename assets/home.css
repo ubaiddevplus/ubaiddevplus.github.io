@@ -67,6 +67,14 @@ h2 {
   font-size: 2rem;
   margin: 0;
 }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand img {
+  border-radius: 50%;
+}
 .hero {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -160,6 +168,10 @@ h2 {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   padding: 16px 0;
+  scrollbar-width: none;
+}
+.shots::-webkit-scrollbar {
+  display: none;
 }
 .shots img {
   width: 220px;
@@ -167,10 +179,27 @@ h2 {
   border-radius: 18px;
   scroll-snap-align: start;
 }
+.shots img,
+.banner {
+  cursor: zoom-in;
+}
+#viewer::backdrop {
+  background: #000d;
+}
 .links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 20px;
+}
+.links a[href^="https://play.google.com"],
+.links a[href^="https://apps.microsoft.com"] {
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 99px;
+  padding: 8px 22px;
 }
 :focus-visible {
   outline: 2px solid var(--accent);
@@ -225,21 +254,4 @@ h2 {
   html {
     scroll-behavior: auto;
   }
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.brand img {
-  border-radius: 50%;
-}
-
-.shots img,
-.banner {
-  cursor: zoom-in;
-}
-#viewer::backdrop {
-  background: #000d;
 }

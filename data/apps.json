@@ -3,10 +3,10 @@
     {
       "id": "sellfully",
       "name": "Sellfully",
-      "status": { "en": "Coming soon", "ar": "قريباً" },
+      "status": { "en": "Available now", "ar": "متاح الآن" },
       "tagline": {
-        "en": "Point of sale and shop management for Android.",
-        "ar": "نقطة بيع وإدارة محل لأندرويد."
+        "en": "Point of sale and shop management for Android and Windows.",
+        "ar": "نقطة بيع وإدارة محل لأندرويد وويندوز."
       },
       "icon": "/assets/apps/sellfully/icon.jpg",
       "banner": "/assets/apps/sellfully/banner.jpg",
@@ -24,6 +24,20 @@
         { "en": "Online store", "ar": "متجر إلكتروني" }
       ],
       "links": [
+        {
+          "label": {
+            "en": "Get it on Google Play",
+            "ar": "حمّله من Google Play"
+          },
+          "url": "https://play.google.com/store/apps/details?id=com.ubaiddevplus.sellfully"
+        },
+        {
+          "label": {
+            "en": "Get it from Microsoft",
+            "ar": "حمّله من Microsoft Store"
+          },
+          "url": "https://apps.microsoft.com/detail/9P58M642C7V8"
+        },
         {
           "label": { "en": "Privacy Policy", "ar": "سياسة الخصوصية" },
           "url": "/apps/sellfully/privacy.html"
